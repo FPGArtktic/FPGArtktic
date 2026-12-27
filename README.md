@@ -119,6 +119,19 @@ Four programs that share one rule: nothing leaves the machine.
   asynchronously, and read the results back as JSON instead of megabytes of
   log. Python, with its own CI, container build and
   [documentation](https://weft-mcp.readthedocs.io/en/main/).
+* [lutshark-index](https://github.com/FPGArtktic/lutshark-index) — a
+  source-level cross-referencer for Intel/Altera Quartus projects, in the
+  manner of Bootlin Elixir, written for code audits in security
+  evaluations (Common Criteria). Click a top-level port and get every
+  SDC/QSF line that constrains it; click a wire and get its drivers,
+  readers and instance connections; follow a Platform Designer system down
+  to the HDL port. Verilog and SystemVerilog are elaborated with slang,
+  VHDL is analysed with vhdl_lang, and SDC, QSF and `_hw.tcl` run in its
+  own sandboxed Tcl interpreter. Every link says how sure it is, and every
+  indexing run lists the files it could not read. Review comments,
+  findings tagged with Common Criteria components, and reports in Markdown
+  and PDF. Rust, one container with no network access. AGPL-3.0, with a
+  commercial licence on request.
 
 ### Embedded Linux
 

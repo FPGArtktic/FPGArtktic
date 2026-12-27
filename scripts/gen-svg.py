@@ -72,7 +72,8 @@ boot = [
 entries = [  # (repo, 1541 name)
  ("GnuRAMage","GNURAMAGE"), ("AutoGit-o-Matic","AUTOGIT-O-MATIC"), ("gpygap","GPYGAP"),
  ("podman_base","PODMAN-WRK"), ("shuttle-stack","SHUTTLE-STACK"), ("glosator","GLOSATOR"),
- ("tachygraf","TACHYGRAF"), ("weft-mcp","WEFT-MCP"), ("rtk-embedded-linux","RTK-EMBED-LINUX"),
+ ("tachygraf","TACHYGRAF"), ("weft-mcp","WEFT-MCP"), ("lutshark-index","LUTSHARK-INDEX"),
+ ("rtk-embedded-linux","RTK-EMBED-LINUX"),
  ("hyprtilt","HYPRTILT"),
  ("lazysubmodules","LAZYSUBMODULES"), ("ohmyzsh-mtsh-theme","MTSH-THEME"),
  ("setup-DotFiles","SETUP-DOTFILES"), ("hugo-theme-c64-boot","C64-BOOT-THEME"),
